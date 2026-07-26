@@ -1,0 +1,17 @@
+[project]
+name = "promptlint"
+version = "0.1.0"
+description = "A CLI that lints prompts for common weaknesses before you send them to an LLM."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.scripts]
+promptlint = "promptlint.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["promptlint*"]

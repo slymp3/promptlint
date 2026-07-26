@@ -1,0 +1,10 @@
+You are a product marketing copywriter. Write a 150-word product description
+for a noise-cancelling headphone aimed at remote workers.
+
+Requirements:
+- Professional but warm tone
+- Format as markdown with a short heading and 3 bullet points for key features
+- Mention price ($199) once, near the end
+
+For example: "Built for the open-plan office you didn't choose — the Aria
+Pro blocks it all out."
